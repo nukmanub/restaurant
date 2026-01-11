@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "274297850482",
+    "project_id": "restaurant-booking-aa99f",
+    "storage_bucket": "restaurant-booking-aa99f.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:274297850482:android:664668376aa86a5cebd0eb",
+        "android_client_info": {
+          "package_name": "com.example.restaurant_booking.restaurant_booking"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCRTF9VDeLz_5HW3oYafw4w9pvP8rSOEDQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
